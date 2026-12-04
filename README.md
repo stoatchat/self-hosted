@@ -65,6 +65,10 @@ To get started, find yourself a suitable server to deploy onto, we recommend sta
 > We recommend using the _KVM 2_ plan at minimum!\
 > Our testing environment for self-hosted currently sits on a KVM 2 instance, and we are happy to assist with issues.
 
+You can also deploy Stoat on your own server with Appdonia:
+
+[![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/stoat)
+
 The instructions going forward will use Hostinger as an example hosting platform, but you should be able to adapt these to other platforms as necessary. There are important details throughout.
 
 ![Select the location](.github/guide/hostinger-1.location.webp)
